@@ -1,29 +1,47 @@
 # Font
+## Desktop 
 
-## Desktop
-
-| Element  | Font Family | style  | size | Line spacing      |
-|:---------|:------------|:-------|:-----|:------------------|
-| H1       | Oswald      | normal | 64pt | 112% line spacing |
-| H2       | Archivo     | normal | 32pt | 125% line spacing |
-| S1       | Oswald      | normal | 28pt | 130% spacing      |
-| Button   | Oswald      | normal | 36pt | 130% spacing      |
-| Body     | Archivo     | normal | 20pt | 142% spacing      |
-| Overline | Archivo     | bold   | 20pt | 131% spacing      |
-| Caption  | Archivo     | italic | 16pt | 135% spacing      |
+| Style name    | Font        | Weight   | font-weight | Size (in REM) | Letter spacing (in rem) | Line Height | Size (in Pt) | Letter spacing |
+| ------------- | ----------- | -------- | ----------- | ------------- | ----------------------- | ----------- | ------------ | -------------- |
+| Headline 1    | Work Sans   | SemiBold | 600         | 2.5           | 0.00                    | 130%        | 40           | 0%             |
+| Headline 2    | Work Sans   | SemiBold | 600         | 2.25          | 0.00                    | 120%        | 36           | 0%             |
+| Headline 3    | Work Sans   | Medium   | 500         | 2             | 0.00                    | 120%        | 32           | 0%             |
+| Headline 4    | Work Sans   | SemiBold | 600         | 1.75          | 0.00                    | 120%        | 28           | 0%             |
+| Headline 5    | Work Sans   | Medium   | 500         | 1.625         | 0.00                    | 120%        | 26           | 0%             |
+| Headline 6    | Work Sans   | Medium   | 500         | 1.5           | 0.00                    | 120%        | 24           | 0%             |
+| Subheader 1   | Work Sans   | SemiBold | 600         | 1.5           | -0.04                   | 125%        | 24           | -4%            |
+| Subheader 2   | Work Sans   | Medium   | 500         | 1.5           | -0.04                   | 125%        | 24           | -4%            |
+| Subheader 3   | Work Sans   | Regular  | 400         | 1.375         | -0.04                   | 130%        | 22           | -4%            |
+| Button text   | Work Sans   | SemiBold | 600         | 1.25          | 0.02                    | 130%        | 20           | 2%             |
+| Code sample   | Roboto Mono | Medium   | 500         | 1             | 0.00                    | 140%        | 16           | 0%             |
+| Overline      | Work Sans   | Bold     | 700         | 1.125         | 0.22                    | 120%        | 18           | 22%            |
+| Body 1        | Archivo     | Regular  | 400         | 1.125         | 0.00                    | 140%        | 18           | 0%             |
+| Body 1 Italic | Archivo     | Italic   | 400         | 1.125         | 0.00                    | 140%        | 18           | 0%             |
+| Body 1 Bold   | Archivo     | SemiBold | 600         | 1.125         | 0.00                    | 140%        | 18           | 0%             |
+| Body 2        | Archivo     | Regular  | 400         | 1             | 0.00                    | 135%        | 16           | 0%             |
+| Body 2 Italic | Archivo     | Italic   | 400         | 1             | 0.00                    | 135%        | 16           | 0%             |
+| Caption       | Archivo     | Italic   | 400         | 0.875         | 0.00                    | 140%        | 14           | 0%             |
 
 ## Mobile
 
-| Element  | Font Family | style  | size | Line spacing      |
-|:---------|:------------|:-------|:-----|:------------------|
-| H1       | Oswald      | normal | 40pt | 130% line spacing |
-| H2       | Archivo     | normal | 20pt | 121% line spacing |
-| S1       | Oswald      | normal | 20pt | 122% spacing      |
-| Button   | Oswald      | normal | 16pt | 131% spacing      |
-| Body     | Archivo     | normal | 16px | 128% spacing      |
-| Overline | Archivo     | bold   | 9px  | 115% spacing      |
-| Caption  | Archivo     | italic | 13pt | 135% spacing      |
-
+| Style name    | Font        | Weight   | font-weight | Size (in REM) | Letter spacing (in rem) | Line Height | Size (in Pt) | Letter spacing |
+| ------------- | ----------- | -------- | ----------- | ------------- | ----------------------- | ----------- | ------------ | -------------- |
+| Headline 1 | Work Sans | SemiBold | 600 | 2 | 0.00 | 130% | 32 | 0% |
+| Headline 2 | Work Sans | SemiBold | 600 | 1.75 | 0.00 | 120% | 28 | 0% |
+| Headline 3 | Work Sans | Medium | 500 | 1.5 | 0.00 | 140% | 24 | 0% |
+| Headline 4 | Work Sans | SemiBold | 600 | 1.5 | 0.00 | 120% | 24 | 0% |
+| Headline 5 | Work Sans | Medium | 500 | 1.5 | 0.00 | 120% | 24 | 0% |
+| Headline 6 | Work Sans | Medium | 500 | 1.375 | 0.00 | 120% | 22 | 0% |
+| Subheader 1 | Work Sans | SemiBold | 600 | 1.5 | -0.04 | 140% | 24 | -4% |
+| Subheader 2 | Work Sans | Medium | 500 | 1.5 | -0.04 | 140% | 24 | -4% |
+| Subheader 3 | Work Sans | Regular | 400 | 1.25 | -0.04 | 140% | 20 | -4% |
+| Button text | Work Sans | SemiBold | 600 | 1.25 | 0.04 | 130% | 20 | 4% |
+| Code sample | Roboto Mono | Medium | 500 | 0.875 | 0.00 | 140% | 14 | 0% |
+| Overline | Work Sans | Bold | 700 | 0.75 | 0.22 | 120% | 12 | 22% |
+| Body 1 | Archivo | Regular | 400 | 1 | 0.00 | 150% | 16 | 0% |
+| Body 1 Italic | Archivo | Italic | 400 | 1 | 0.00 | 150% | 16 | 0% |
+| Body 1 Bold | Archivo | SemiBold | 600 | 1 | 0.00 | 150% | 16 | 0% |
+| Caption | Archivo | Italic | 400 | 0.75 | 0.00 | 140% | 12 | 0% |
 
 # Colors
 
